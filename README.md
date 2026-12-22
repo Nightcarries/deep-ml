@@ -2,11 +2,18 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**7** solved · 0 problems · 0 labs · 3 math · 4 intuition
+**11** solved · 2 problems · 0 labs · 4 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
 [**Browse the interactive portfolio**](https://Nightcarries.github.io/deep-ml/) to replay this filling in over time.
+
+## Problems
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2026-12-22 | [solution](problems/0001-matrix-vector-dot-product) |
+| [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-22 | [solution](problems/0009-matrix-times-matrix) |
 
 ## Math
 
@@ -14,6 +21,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Matrix Basics](https://www.deep-ml.com/math-problems/9) | easy | 2026-12-21 | [solution](math/0009-matrix-basics) |
 | [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-12-21 | [solution](math/0007-vector-operations) |
+| [Inverse and Rank](https://www.deep-ml.com/math-problems/12) | medium | 2026-12-22 | [solution](math/0012-inverse-and-rank) |
 | [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-12-08 | [solution](math/0010-matrix-multiplication) |
 
 ## Intuition
@@ -22,6 +30,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [As the crow flies](https://www.deep-ml.com/intuition/as-the-crow-flies) | easy | 2026-12-07 | [solution](intuition/as-the-crow-flies-as-the-crow-flies) |
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-08 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
+| [How much does it stretch?](https://www.deep-ml.com/intuition/how-much-stretch) | easy | 2026-12-22 | [solution](intuition/how-much-stretch-how-much-does-it-stretch) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-08 | [solution](intuition/match-score-match-score) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-08 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:42:10.858Z",
+  "generated_at": "2026-12-29T11:42:13.035Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -85,6 +85,56 @@
       "path": "math/0009-matrix-basics",
       "first_solved_at": "2026-12-21T15:35:33.848Z",
       "last_pushed_at": "2026-12-21T15:35:33.848Z"
+    },
+    "problem:1": {
+      "kind": "problem",
+      "id": "1",
+      "title": "Matrix-Vector Dot Product",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1",
+      "path": "problems/0001-matrix-vector-dot-product",
+      "first_solved_at": "2026-12-22T05:54:07.962Z",
+      "last_pushed_at": "2026-12-22T05:54:07.962Z",
+      "language": "python",
+      "lines": 12
+    },
+    "problem:9": {
+      "kind": "problem",
+      "id": "9",
+      "title": "Matrix times Matrix ",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/9",
+      "path": "problems/0009-matrix-times-matrix",
+      "first_solved_at": "2026-12-22T06:07:50.479Z",
+      "last_pushed_at": "2026-12-22T06:07:50.479Z",
+      "language": "python",
+      "lines": 7
+    },
+    "intuition:how-much-stretch": {
+      "kind": "intuition",
+      "id": "how-much-stretch",
+      "title": "How much does it stretch?",
+      "difficulty": "easy",
+      "category": "Shapes in space",
+      "url": "https://www.deep-ml.com/intuition/how-much-stretch",
+      "path": "intuition/how-much-stretch-how-much-does-it-stretch",
+      "first_solved_at": "2026-12-22T06:35:45.657Z",
+      "last_pushed_at": "2026-12-22T06:35:45.657Z",
+      "language": "python",
+      "lines": 8
+    },
+    "math:12": {
+      "kind": "math",
+      "id": "12",
+      "title": "Inverse and Rank",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/12",
+      "path": "math/0012-inverse-and-rank",
+      "first_solved_at": "2026-12-22T06:43:26.234Z",
+      "last_pushed_at": "2026-12-22T06:43:26.234Z"
     }
   }
 }
