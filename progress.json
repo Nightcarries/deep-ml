@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:42:13.035Z",
+  "generated_at": "2026-12-29T11:42:15.443Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -135,6 +135,80 @@
       "path": "math/0012-inverse-and-rank",
       "first_solved_at": "2026-12-22T06:43:26.234Z",
       "last_pushed_at": "2026-12-22T06:43:26.234Z"
+    },
+    "problem:8": {
+      "kind": "problem",
+      "id": "8",
+      "title": "Calculate 2x2 Matrix Inverse",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/8",
+      "path": "problems/0008-calculate-2x2-matrix-inverse",
+      "first_solved_at": "2026-12-25T06:23:37.091Z",
+      "last_pushed_at": "2026-12-25T06:23:37.091Z",
+      "language": "python",
+      "lines": 20
+    },
+    "intuition:how-wrong": {
+      "kind": "intuition",
+      "id": "how-wrong",
+      "title": "How wrong is the forecast?",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/how-wrong",
+      "path": "intuition/how-wrong-how-wrong-is-the-forecast",
+      "first_solved_at": "2026-12-25T08:35:26.328Z",
+      "last_pushed_at": "2026-12-25T08:35:26.328Z",
+      "language": "python",
+      "lines": 8
+    },
+    "intuition:line-of-best-fit": {
+      "kind": "intuition",
+      "id": "line-of-best-fit",
+      "title": "Through the cloud",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/line-of-best-fit",
+      "path": "intuition/line-of-best-fit-through-the-cloud",
+      "first_solved_at": "2026-12-25T08:48:30.413Z",
+      "last_pushed_at": "2026-12-25T08:48:30.413Z",
+      "language": "python",
+      "lines": 10
+    },
+    "intuition:the-shadow": {
+      "kind": "intuition",
+      "id": "the-shadow",
+      "title": "The shadow",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/the-shadow",
+      "path": "intuition/the-shadow-the-shadow",
+      "first_solved_at": "2026-12-25T08:52:44.243Z",
+      "last_pushed_at": "2026-12-25T08:52:44.243Z",
+      "language": "python",
+      "lines": 8
+    },
+    "math:14": {
+      "kind": "math",
+      "id": "14",
+      "title": "Orthogonality and Projections",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/14",
+      "path": "math/0014-orthogonality-and-projections",
+      "first_solved_at": "2026-12-25T08:56:00.265Z",
+      "last_pushed_at": "2026-12-25T08:56:00.265Z"
+    },
+    "math:34": {
+      "kind": "math",
+      "id": "34",
+      "title": "Least Squares and the Normal Equations",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/34",
+      "path": "math/0034-least-squares-and-the-normal-equations",
+      "first_solved_at": "2026-12-25T13:12:53.447Z",
+      "last_pushed_at": "2026-12-25T13:12:53.447Z"
     }
   }
 }
