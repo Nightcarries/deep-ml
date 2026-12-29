@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:42:22.197Z",
+  "generated_at": "2026-12-29T12:18:23.298Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -296,6 +296,19 @@
       "last_pushed_at": "2026-12-29T11:40:43.457Z",
       "language": "python",
       "lines": 45
+    },
+    "problem:313": {
+      "kind": "problem",
+      "id": "313",
+      "title": "Numerical Gradient Checking",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/313",
+      "path": "problems/0313-numerical-gradient-checking",
+      "first_solved_at": "2026-12-29T12:18:22.510Z",
+      "last_pushed_at": "2026-12-29T12:18:22.510Z",
+      "language": "python",
+      "lines": 33
     }
   }
 }
